@@ -141,6 +141,9 @@ static const SDL_RenderDriver *render_drivers[] = {
 #ifdef SDL_VIDEO_RENDER_VULKAN
     &VULKAN_RenderDriver,
 #endif
+#ifdef SDL_VIDEO_RENDER_XGU
+    &XGU_RenderDriver,
+#endif
 #ifdef SDL_VIDEO_RENDER_GPU
     &GPU_RenderDriver,
 #endif
